@@ -379,6 +379,8 @@ Metrics/MethodLength:
     - hash
     - heredoc
     - method_call
+  Exclude:
+    - db/migrate/*.rb
 
 # Avoid long parameter lists (3-4 items max)
 # https://rubystyle.guide/#too-many-params
