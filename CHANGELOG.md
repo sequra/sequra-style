@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.20.1](https://github.com/sequra/sequra-style/compare/v1.20.0...v1.20.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **rubocop:** exclude migrations from Metrics/MethodLength ([#100](https://github.com/sequra/sequra-style/issues/100)) ([5d8e7af](https://github.com/sequra/sequra-style/commit/5d8e7af0d592f401bab8675796a4d0b381572bcd))
+
 ## [1.20.0](https://github.com/sequra/sequra-style/compare/v1.19.0...v1.20.0) (2026-08-26)
 
 
