@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.21.0](https://github.com/sequra/sequra-style/compare/v1.20.1...v1.21.0) (2026-12-22)
+
+
+### Features
+
+* [COR-3069] Flag literal record ids and short negative includes in specs ([#98](https://github.com/sequra/sequra-style/issues/98)) ([c249215](https://github.com/sequra/sequra-style/commit/c249215319290d41799ad8f16ad3630e7e48d69b))
+
 ## [1.20.1](https://github.com/sequra/sequra-style/compare/v1.20.0...v1.20.1) (2026-12-03)
 
 
